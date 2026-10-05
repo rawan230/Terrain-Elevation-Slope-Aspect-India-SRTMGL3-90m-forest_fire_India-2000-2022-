@@ -4,7 +4,7 @@
 > ### Audit update (2026-09-25)
 > This repository's step was recalculated independently from the raw data in a full end-to-end audit.
 > **Corrected results, reproduction checks and audit code: [`AUDIT_2026-09-25.md`](AUDIT_2026-09-25.md)** and `audit_2026-09-25/`.
-> Earlier text below is kept for the record (it also remains in the git history). Statements superseded by the audit:
+> This README reflects the audited v2 results. Notes on corrections made by the audit:
 >
 > - **−46.9 m elevation**: located at the Neyveli open-cast lignite mines; most likely real terrain, not an SRTM artefact.
 >
